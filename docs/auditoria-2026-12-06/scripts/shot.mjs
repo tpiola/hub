@@ -1,0 +1,12 @@
+import { createRequire } from 'node:module';
+const require = createRequire('/home/claude/repos/reidasvendas/package.json');
+const { chromium } = require('playwright');
+const [url,out]=process.argv.slice(2);
+const b=await chromium.launch({executablePath:'/opt/pw-browsers/chromium-1248/chrome-linux64/chrome',args:['--no-sandbox']});
+const p=await b.newPage({viewport:{width:1440,height:900}});
+await p.emulateMedia({reducedMotion:'reduce'});
+await p.goto(url,{waitUntil:'networkidle'});
+await p.evaluate(()=>{window.scrollTo(0,0);for(const el of document.querySelectorAll('body *')){const s=getComputedStyle(el);if(s.position==='fixed'&&parseInt(s.bottom)<=40&&el.getBoundingClientRect().top>innerHeight*0.5)el.style.display='none';}});
+await p.waitForTimeout(1500);
+await p.screenshot({path:out});
+await b.close();

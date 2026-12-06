@@ -1,0 +1,39 @@
+{
+ "run": "2026-12-06",
+ "phase": "lote-1-concluido",
+ "lotes": [
+  {
+   "id": 1,
+   "projetos": [
+    "reidasvendas",
+    "thiagopiola",
+    "saudegpt",
+    "sentinela-saude-ambiental",
+    "valdecikeeus"
+   ],
+   "status": "concluido"
+  }
+ ],
+ "proximo_lote": [
+  "valdecikeeus (perf)",
+  "farmaciapopulartiaozinho (CLS)",
+  "tpiolalocal (decisão)"
+ ],
+ "bloqueios": [
+  "vercel_mcp_403",
+  "gh_token_invalido"
+ ],
+ "backups": {
+  "reidasvendas": "backup/pre-audit-20261206",
+  "thiagopiola": "backup/pre-audit-20261206",
+  "saudegpt": "backup/pre-audit-20261206",
+  "sentinela-saude-ambiental": "backup/pre-audit-20261206",
+  "valdecikeeus": "backup/pre-audit-20261206"
+ },
+ "nao_tocar_sem_ok": [
+  "renomear repos/projetos",
+  "arquivar repos",
+  "domínios órfãos",
+  "páginas de serviço do flagship"
+ ]
+}

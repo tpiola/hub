@@ -1,0 +1,312 @@
+[
+ {
+  "projeto": "Rei das Vendas",
+  "repo": "https://github.com/tpiola/reidasvendas",
+  "producao": "https://www.reidasvendas.com.br/",
+  "vercel": "prj_pcMEMsQCigN8NVGVqm8uiWgSSLVL",
+  "stack": "Next 16.4.6 / React 19.3 / pnpm",
+  "lighthouse": {
+   "mobile": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 96,
+    "seo": 100,
+    "LCP": "2.0 s",
+    "CLS": "0",
+    "TBT": "140 ms",
+    "fetchTime": "2026-12-06T22:24:44.037Z"
+   },
+   "desktop": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 96,
+    "seo": 100,
+    "LCP": "0.6 s",
+    "CLS": "0",
+    "TBT": "30 ms",
+    "fetchTime": "2026-12-06T22:24:56.378Z"
+   }
+  },
+  "antes": {
+   "mobile": [
+    99,
+    100,
+    96,
+    100
+   ],
+   "desktop": [
+    100,
+    100,
+    96,
+    100
+   ]
+  },
+  "commits": [
+   "bac5857",
+   "bc6fe85",
+   "43eae1f"
+  ],
+  "backup": "backup/pre-audit-20261206",
+  "posicionamento": "Site profissional para o comércio local de Franca, feito por um farmacêutico que vende no balcão há 12 anos; contra o site bonito que não leva ao WhatsApp; um preço só.",
+  "status": "PRONTO"
+ },
+ {
+  "projeto": "Thiago Piola",
+  "repo": "https://github.com/tpiola/thiagopiola",
+  "producao": "https://thiagopiola.com.br/",
+  "vercel": "prj_jxFRkFQJJ2Vzpyl3p9vSMBpvazaw",
+  "stack": "Next 16.4.0 (webpack)",
+  "lighthouse": {
+   "mobile": {
+    "performance": 90,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "LCP": "2.4 s",
+    "CLS": "0",
+    "TBT": "350 ms",
+    "fetchTime": "2026-12-06T22:34:08.897Z"
+   },
+   "desktop": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "LCP": "0.5 s",
+    "CLS": "0",
+    "TBT": "0 ms",
+    "fetchTime": "2026-12-06T22:34:21.720Z"
+   }
+  },
+  "antes": {
+   "mobile": [
+    95,
+    97,
+    100,
+    100
+   ],
+   "desktop": [
+    100,
+    97,
+    100,
+    100
+   ]
+  },
+  "commits": [
+   "4767c82",
+   "ceeb4aa",
+   "029cacc",
+   "598e5a3"
+  ],
+  "backup": "backup/pre-audit-20261206",
+  "status": "PRONTO"
+ },
+ {
+  "projeto": "Escola de Saúde (SaúdeGPT)",
+  "repo": "https://github.com/tpiola/saudegpt",
+  "producao": "https://saudegpt.com/",
+  "stack": "Next",
+  "lighthouse": {
+   "mobile": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "LCP": "2.1 s",
+    "CLS": "0",
+    "TBT": "150 ms",
+    "fetchTime": "2026-12-06T22:25:34.664Z"
+   },
+   "desktop": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "LCP": "0.7 s",
+    "CLS": "0",
+    "TBT": "0 ms",
+    "fetchTime": "2026-12-06T22:25:49.414Z"
+   }
+  },
+  "antes": {
+   "mobile": [
+    96,
+    96,
+    100,
+    100
+   ],
+   "desktop": [
+    100,
+    96,
+    100,
+    100
+   ]
+  },
+  "commits": [
+   "c168b6e"
+  ],
+  "backup": "backup/pre-audit-20261206",
+  "status": "PRONTO",
+  "alerta": "saudegpt.com.br serve outro site (Cloudflare/Vite), mobile 35"
+ },
+ {
+  "projeto": "Sentinela Saúde Ambiental",
+  "repo": "https://github.com/tpiola/sentinela-saude-ambiental",
+  "producao": "https://www.sentinelasaudeambiental.com.br/",
+  "stack": "Next (site/)",
+  "lighthouse": {
+   "mobile": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "LCP": "2.5 s",
+    "CLS": "0",
+    "TBT": "200 ms",
+    "fetchTime": "2026-12-06T22:26:04.501Z"
+   },
+   "desktop": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "LCP": "0.5 s",
+    "CLS": "0",
+    "TBT": "10 ms",
+    "fetchTime": "2026-12-06T22:26:18.200Z"
+   }
+  },
+  "antes": {
+   "mobile": [
+    97,
+    97,
+    100,
+    100
+   ],
+   "desktop": [
+    100,
+    97,
+    100,
+    100
+   ]
+  },
+  "commits": [
+   "e964b9c"
+  ],
+  "backup": "backup/pre-audit-20261206",
+  "status": "PRONTO"
+ },
+ {
+  "projeto": "Keeus",
+  "repo": "https://github.com/tpiola/valdecikeeus",
+  "producao": "https://valdecikeeus.vercel.app/",
+  "stack": "Next 16 / framer-motion",
+  "lighthouse": {
+   "mobile": {
+    "performance": 87,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "LCP": "2.6 s",
+    "CLS": "0",
+    "TBT": "390 ms",
+    "fetchTime": "2026-12-06T22:26:31.997Z"
+   },
+   "desktop": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "LCP": "0.6 s",
+    "CLS": "0",
+    "TBT": "10 ms",
+    "fetchTime": "2026-12-06T22:26:48.811Z"
+   }
+  },
+  "antes": {
+   "mobile": [
+    88,
+    93,
+    100,
+    100
+   ],
+   "desktop": [
+    100,
+    93,
+    100,
+    100
+   ]
+  },
+  "commits": [
+   "d650411",
+   "6729aa7",
+   "95b704f",
+   "01dcccf"
+  ],
+  "backup": "backup/pre-audit-20261206",
+  "status": "PENDENTE",
+  "causa": "Performance mobile 87 (< 90) por TBT do framer-motion"
+ },
+ {
+  "projeto": "Drogalar / Sete Lírios",
+  "repo": "https://github.com/tpiola/drogalar",
+  "producao": "https://drogalar.vercel.app/",
+  "stack": "HTML estático",
+  "lighthouse": {
+   "mobile": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69,
+    "LCP": "1.6 s",
+    "CLS": "0",
+    "TBT": "120 ms",
+    "fetchTime": "2026-12-06T21:45:10.998Z"
+   },
+   "desktop": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69,
+    "LCP": "0.4 s",
+    "CLS": "0",
+    "TBT": "0 ms",
+    "fetchTime": "2026-12-06T21:45:26.364Z"
+   }
+  },
+  "commits": [],
+  "status": "SEM MUDANÇA",
+  "nota": "noindex intencional"
+ },
+ {
+  "projeto": "Drogaria Popular do Tiãozinho",
+  "repo": "https://github.com/tpiola/farmaciapopulartiaozinho",
+  "producao": "https://farmaciapopulartiaozinho.vercel.app/",
+  "stack": "HTML estático + app.js",
+  "lighthouse": {
+   "mobile": {
+    "performance": 89,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69,
+    "LCP": "2.4 s",
+    "CLS": "0.183",
+    "TBT": "90 ms",
+    "fetchTime": "2026-12-06T21:48:12.423Z"
+   },
+   "desktop": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69,
+    "LCP": "0.4 s",
+    "CLS": "0.032",
+    "TBT": "0 ms",
+    "fetchTime": "2026-12-06T21:48:25.426Z"
+   }
+  },
+  "commits": [],
+  "status": "PENDENTE",
+  "causa": "CLS 0,183 mobile; noindex intencional"
+ }
+]

@@ -1,5 +1,7 @@
 # TPiola Hub
 
+> Última auditoria de portfólio: [06/12/2026](./docs/auditoria-2026-12-06/RELATORIO.md) — relatório, evidências, inventário e pendências.
+
 Fonte única de governança dos projetos mantidos na conta [`@tpiola`](https://github.com/tpiola).
 
 Este repositório não é uma aplicação para deploy. Ele documenta quais projetos são oficiais, quais podem ser publicados e quais existem apenas para histórico, template ou experimentação.
