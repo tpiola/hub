@@ -1,0 +1,14 @@
+# Dependencies / Python
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+.env*
+
+# OS / logs
+.DS_Store
+*.log
